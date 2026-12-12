@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/workshop/:path*", "destination": "/api/mirror" },
+    { "source": "/api/downloads/:path*", "destination": "/api/mirror" },
+    { "source": "/healthz", "destination": "/api/mirror" }
+  ]
+}
